@@ -1,0 +1,5 @@
+# Routing holdout design
+
+Use the 32 existing CLINC labels, hash ranks 16 to 30 in each, and retain all 480 requests. Compute both canonical serializers under the unchanged joint CPU scoring routine for Qwen2.5-1.5B-Instruct Q8_0 at temperature one with local masking. Hold the prompt fixed for each pair. Check direct scores on ordered rows 0, 239 and 479 for calls 0, 15 and 31, both serializers. Store a digest of the selected requests, model, DLL and implementation before the first scores.
+
+The primary target is the fraction with different surviving semantic-call sets at p = .90 when changing the serializer tree, separately fixing either raw leaf distribution. Also report actual serializer comparisons, disjoint sets, mean TV, gold access and expected one-draw correctness. Vary p to .80 and .95 without changing scores. Keep both orders of a request paired. Use 10,000 percentile bootstrap samples within the 32 fixed labels, resampling 15 requests per label and averaging the 32 labels equally, with PCG64 seed 20261219. No adaptive stopping. This is a replication within a benchmark and checkpoint, using new utterances for the same labels.

@@ -1,0 +1,400 @@
+{
+  "thresholds": [
+    "3/5",
+    "2/3",
+    "37/50",
+    "3/4",
+    "9/10"
+  ],
+  "trees_per_record": 26,
+  "source_sha256": {
+    "qwen15-0.jsonl": "3b46b47fa0c9256fee8897b40ac49c563859987b91358a3adda1cb2cf77f16bc",
+    "qwen15-1.jsonl": "91ec81269c7686eb256a5e1d3757479489e5b522882c57dfe1f8e664be075d86",
+    "lfm12-0.jsonl": "01f6cff0f1ab05ca27a3c362b5b9aba8f0dd325dd41c99e2402f140de259bd53",
+    "lfm12-1.jsonl": "75b6742bc21e342476bc6c75bc14e3c37a69d10f2b3213c96bee7c6e2f24d7c9"
+  },
+  "breakdown": {
+    "qwen15/ag_news/3/5": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 1,
+      "outside_rank_support_groups": 1,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/ag_news/2/3": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/ag_news/37/50": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/ag_news/3/4": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/ag_news/9/10": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/belebele/3/5": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 20,
+      "outside_rank_support_groups": 14,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/belebele/2/3": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 5,
+      "utility_reversal_groups": 3,
+      "largest_utility_reversal_pp": 1.653121301072276,
+      "largest_reversal_witness": {
+        "prompt_sha256": "07732cb1340fe0120fc700a4271727bc3204c9c6458be77b0eac7bfa15c28bc6",
+        "group_id": "bb-a3c998c9fac02bd477",
+        "ranked_printed_slots_zero_based": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "ranked_probabilities": [
+          0.3654747093334484,
+          0.32105602180818654,
+          0.16932215808765128,
+          0.14414711077071377
+        ],
+        "minimizing_tree_in_rank_bitmasks": [
+          [
+            1,
+            [
+              4,
+              8
+            ]
+          ],
+          2
+        ],
+        "rank_score": 0.28609711506467134,
+        "min_score": 0.2695659020539486
+      }
+    },
+    "qwen15/belebele/37/50": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/belebele/3/4": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "qwen15/belebele/9/10": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "lfm12/ag_news/3/5": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 7,
+      "outside_rank_support_groups": 7,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "lfm12/ag_news/2/3": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 1,
+      "outside_rank_support_groups": 1,
+      "utility_reversal_records": 3,
+      "utility_reversal_groups": 2,
+      "largest_utility_reversal_pp": 0.79888707911511,
+      "largest_reversal_witness": {
+        "prompt_sha256": "fec3dbd99f7d2f66dec80ddf842c99591b7fe771ba0f68ca978d53879f9f2803",
+        "group_id": "AGNews-test-2488",
+        "ranked_printed_slots_zero_based": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "ranked_probabilities": [
+          0.37686800923080904,
+          0.33149807668399484,
+          0.21762619373577774,
+          0.0740077203494184
+        ],
+        "minimizing_tree_in_rank_bitmasks": [
+          [
+            1,
+            [
+              4,
+              8
+            ]
+          ],
+          2
+        ],
+        "rank_score": 0.31538764991340895,
+        "min_score": 0.3073987791222578
+      }
+    },
+    "lfm12/ag_news/37/50": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 1,
+      "utility_reversal_groups": 1,
+      "largest_utility_reversal_pp": 0.11264090459912156,
+      "largest_reversal_witness": {
+        "prompt_sha256": "2ee49cec937c466b0ef2ff615040da1d234902aaac4cb21a6240dbaeee7c6a60",
+        "group_id": "AGNews-test-6616",
+        "ranked_printed_slots_zero_based": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "ranked_probabilities": [
+          0.2943720151562551,
+          0.2582809362329415,
+          0.25215642577332825,
+          0.1951906228374751
+        ],
+        "minimizing_tree_in_rank_bitmasks": [
+          [
+            [
+              1,
+              8
+            ],
+            4
+          ],
+          2
+        ],
+        "rank_score": 0.25504616763098076,
+        "min_score": 0.25391975858498955
+      }
+    },
+    "lfm12/ag_news/3/4": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "lfm12/ag_news/9/10": {
+      "records": 1024,
+      "groups": 256,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "lfm12/belebele/3/5": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 139,
+      "outside_rank_support_groups": 65,
+      "utility_reversal_records": 1,
+      "utility_reversal_groups": 1,
+      "largest_utility_reversal_pp": 0.4128009144303965,
+      "largest_reversal_witness": {
+        "prompt_sha256": "49e3a50eb16c7cec6cb4d57de3e2b78d93a7a46bee1642b121708ed86ff7a800",
+        "group_id": "bb-c39841d2f74cf904dd",
+        "ranked_printed_slots_zero_based": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "ranked_probabilities": [
+          0.40495456868519186,
+          0.32293183589285557,
+          0.16906086566784867,
+          0.10305272975410391
+        ],
+        "minimizing_tree_in_rank_bitmasks": [
+          [
+            1,
+            [
+              4,
+              8
+            ]
+          ],
+          2
+        ],
+        "rank_score": 0.314276933334166,
+        "min_score": 0.31014892418986206
+      }
+    },
+    "lfm12/belebele/2/3": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 26,
+      "outside_rank_support_groups": 24,
+      "utility_reversal_records": 27,
+      "utility_reversal_groups": 20,
+      "largest_utility_reversal_pp": 2.66739227782488,
+      "largest_reversal_witness": {
+        "prompt_sha256": "c6b52a1a87e8cfb7cacd00340ada444457cad2616acf1a6a9f826452598f325e",
+        "group_id": "bb-b1a3d144733261c896",
+        "ranked_printed_slots_zero_based": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "ranked_probabilities": [
+          0.33437937518365496,
+          0.3321286124228084,
+          0.1862788403570494,
+          0.14721317203648732
+        ],
+        "minimizing_tree_in_rank_bitmasks": [
+          [
+            1,
+            [
+              4,
+              8
+            ]
+          ],
+          2
+        ],
+        "rank_score": 0.278490506123923,
+        "min_score": 0.25181658334567425
+      }
+    },
+    "lfm12/belebele/37/50": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 2,
+      "utility_reversal_groups": 2,
+      "largest_utility_reversal_pp": 0.05899136906088101,
+      "largest_reversal_witness": {
+        "prompt_sha256": "06266ae9556e97867157d8a172927ee1845c0424e2d04b018141be18e729a697",
+        "group_id": "bb-82d2667c601c95c7a0",
+        "ranked_printed_slots_zero_based": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "ranked_probabilities": [
+          0.2868909489268773,
+          0.2728899513539646,
+          0.2582798028949947,
+          0.1819392968241633
+        ],
+        "minimizing_tree_in_rank_bitmasks": [
+          [
+            [
+              1,
+              8
+            ],
+            2
+          ],
+          4
+        ],
+        "rank_score": 0.25658570643848166,
+        "min_score": 0.2559957927478728
+      }
+    },
+    "lfm12/belebele/3/4": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    },
+    "lfm12/belebele/9/10": {
+      "records": 1536,
+      "groups": 128,
+      "uniform_records": 0,
+      "outside_rank_support_records": 0,
+      "outside_rank_support_groups": 0,
+      "utility_reversal_records": 0,
+      "utility_reversal_groups": 0,
+      "largest_utility_reversal_pp": 0.0,
+      "largest_reversal_witness": null
+    }
+  }
+}

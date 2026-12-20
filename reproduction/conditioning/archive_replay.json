@@ -1,0 +1,56 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "sha256": {
+    "reproduction.zip": "32211b86c2adb8370178302c4821d018bfad895b1c89d184372749c76035c5b7",
+    "arxiv-v3/experiments/distortion/test_check.py": "7e82ede84bc5886e56db89af2428648114d3158364626988cc360bfc209a3eb8",
+    "arxiv-v3/experiments/distortion/check.py": "768212240334e94ceac527a8c47da4ea86bc2e5866d5391c6ff79d052b6b89f4",
+    "arxiv-v3/experiments/distortion/summary.json": "6a925a360732d5a2596b9fa36897f6bda64476216ac25f25beaf25cc6f093ae9",
+    "cpu_assembled/qwen15-0.jsonl": "3b46b47fa0c9256fee8897b40ac49c563859987b91358a3adda1cb2cf77f16bc",
+    "cpu_assembled/qwen15-1.jsonl": "91ec81269c7686eb256a5e1d3757479489e5b522882c57dfe1f8e664be075d86",
+    "cpu_assembled/lfm12-0.jsonl": "01f6cff0f1ab05ca27a3c362b5b9aba8f0dd325dd41c99e2402f140de259bd53",
+    "cpu_assembled/lfm12-1.jsonl": "75b6742bc21e342476bc6c75bc14e3c37a69d10f2b3213c96bee7c6e2f24d7c9",
+    "manifest.json": "591eb608967ffa1b774e7642c3ba91ebde1ad5f22222be7c12c6a0878c200705",
+    "prompts0.jsonl": "e4ffd4a8dad6d5d7221d4a02a8c9306dcc7543dfe9bd4c92c73d9d1dd6406059",
+    "prompts1.jsonl": "b00bfced14d13e0a986293c985194053d496a27123663e7903b0feac71a79a3c",
+    "scores.csv": "2ee3101aeaf150eb0daee680010c74542d86f48b056deeeb0b66fede43a81e58",
+    "historical_results.json": "c2f187531075ede061a0ab79ed35ec7ed4b9aa17aded6d9acc1425a2e3793618"
+  },
+  "test_check": "33280 ordered-weight, tree and threshold combinations checked",
+  "source_prompts": 5120,
+  "score_rows_validated": 10240,
+  "pooled_describe_exactly_matches_reference": true,
+  "historical_coverage_check": {
+    "qwen15": {
+      "rank_minus_fitted": 0.0087890625,
+      "ci95": [
+        0.004882812499999999,
+        0.013671874999999998
+      ],
+      "passed": false
+    },
+    "lfm12": {
+      "rank_minus_fitted": 0.02294921875,
+      "ci95": [
+        0.0166015625,
+        0.029947916666666664
+      ],
+      "passed": true
+    }
+  },
+  "counts": {
+    "n": 5120,
+    "k1": 2986,
+    "kd": 1595
+  },
+  "interior": {
+    "median": 1.0158420477605776,
+    "mean": 1.017839568211543,
+    "p95": 1.0426696701385698,
+    "max": 1.0512196561122582,
+    "argmax": "lfm12/8acfec1e5c99c41685828b96d9fcd88e1c55e13df78642dc813e2b4e7fd620bc",
+    "within_one_percent": 192,
+    "within_1e-12": 0
+  },
+  "absolute_max": 0.0013114857760588641
+}

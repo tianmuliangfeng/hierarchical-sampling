@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the bytes covered by the numerical archive's checksums.
+reproduction/** -text
+*.zip binary

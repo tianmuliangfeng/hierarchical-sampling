@@ -1,0 +1,37 @@
+Model   Task      k=1   k=2   k=3   k=4
+lfm12   ag_news    638    44    21   321
+lfm12   belebele   366   105    88   977
+qwen15  ag_news    926    92     3     3
+qwen15  belebele  1056   127    59   294
+Incomplete counts for k = 1 to 4 are 0 66 1550 27943
+None of 128,000 pairs of disjoint blocks has a 9:1 mass ratio.
+Only tie at qwen15/23f32100d1cfc948296742c09ad1b3aa03747d6693a384aae5461577e2245591 AGNews-test-653 rotation 3, printed A and B.
+Interior sample of 539 pairs. Strict improvements 539.
+Contraction optimal on 368 of 368 with k=2 and 2 of 171 with k=3.
+Rational enclosures certify each rounded value below. All KL values in nats.
+m1 sharp factor 1.0536
+m1_ratio median 1.0158 1.015842047761
+  Maximum at lfm12/8acfec1e5c99c41685828b96d9fcd88e1c55e13df78642dc813e2b4e7fd620bc k = 3
+  optimum 0.004351 0.004350828604
+  m1 0.004574 0.004573676549
+  ratio 1.0512 1.051219656112
+  gap 0.000223 0.000222847945
+m1_gap median 0.000114 0.000114327245
+  Maximum at qwen15/e90492fc59f8637ae57030acc597224893b7dea78b0e11cf2164c10eb62133d2 k = 2
+  optimum 0.040305 0.040305029002
+  m1 0.041617 0.041616514778
+  ratio 1.0325 1.032539010851
+  gap 0.001311 0.001311485776
+m2 sharp factor 1.0273
+m2_ratio median 1.0000 1.000000000000
+  Maximum at lfm12/ea8ded64d1d864b7e852061232479dab1303912da1bebb0fb332128a0336e6bd k = 3
+  optimum 0.011505 0.011504502698
+  m2 0.011737 0.011736830036
+  ratio 1.0202 1.020194470272
+  gap 0.000232 0.000232327338
+m2_gap median 0.000000 0.000000000000
+  Maximum at lfm12/afcc498e8deffc6d997bb8f2e9b88158ea4682e2ce60d6e14ee24e1d993ef76c k = 3
+  optimum 0.015633 0.015632850966
+  m2 0.015901 0.015900890433
+  ratio 1.0171 1.017145910738
+  gap 0.000268 0.000268039467

@@ -1,0 +1,30 @@
+{
+  "qwen15/belebele": {
+    "gold_support_disagreements": 4,
+    "rows_affected": 1,
+    "mean_abs_raw_gold_delta": 0.004652186857669102,
+    "max_abs_raw_gold_delta": 0.03358467983491231,
+    "passed": false
+  },
+  "qwen15/ag_news": {
+    "gold_support_disagreements": 0,
+    "rows_affected": 0,
+    "mean_abs_raw_gold_delta": 0.0033089876746879568,
+    "max_abs_raw_gold_delta": 0.033257808894551655,
+    "passed": true
+  },
+  "lfm12/belebele": {
+    "gold_support_disagreements": 2,
+    "rows_affected": 1,
+    "mean_abs_raw_gold_delta": 0.016146676256136465,
+    "max_abs_raw_gold_delta": 0.06185683497668415,
+    "passed": false
+  },
+  "lfm12/ag_news": {
+    "gold_support_disagreements": 5,
+    "rows_affected": 1,
+    "mean_abs_raw_gold_delta": 0.007767324278601495,
+    "max_abs_raw_gold_delta": 0.024613756780607288,
+    "passed": false
+  }
+}

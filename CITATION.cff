@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+title: "Hierarchical sampling: analysis and reproduction code"
+message: "Please cite the long manuscript below. For experimental data, see reproduction/NOTICE.md for attribution and third-party terms."
+authors:
+  - family-names: Zeng
+    given-names: Sixian
+    orcid: "https://orcid.org/0009-0003-3590-2362"
+repository-code: "https://github.com/tianmuliangfeng/hierarchical-sampling"
+date-released: "2026-12-20"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Reachability and Distributional Distortion in Hierarchical Top-p Sampling"
+  authors:
+    - family-names: Zeng
+      given-names: Sixian
+      orcid: "https://orcid.org/0009-0003-3590-2362"
+  year: 2026
+  url: "https://tianmuliangfeng.github.io/papers/hierarchical-sampling/"
+  notes: "Extended manuscript, 20 December 2026. Related preprint record: arXiv:2612.03769."

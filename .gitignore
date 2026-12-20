@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# The paper is hosted separately. Keep manuscript files out of this repository.
+/source/
+*.pdf
+*.tex
+*.bbl
+*.bst
+*.zip
+!/reproduction.zip

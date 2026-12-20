@@ -1,0 +1,44 @@
+Four labeled leaves of weights (85,81,9,1)/176 at p = 9/10.
+Each tuple lists unordered children. The leaf names are their unnormalized weights.
+All 26 reduced rooted trees are enumerated, with every arity allowed.
+Mass ties favor the earliest descendant in the input order. Equality stops the scan.
+Output entries are exact fractions in descending input order.
+KL is output to source in nats. Decimal values are for display only.
+A 14-term rational series plus a geometric remainder bounds each KL
+in an interval narrower than 1e-22 nats. Only exact rational comparisons are used.
+
+ #  Tree                Output law                                     KL (nats)         Tag
+ 1  (85,81,9,1)         (85/166,81/166,0,0)                            0.058496206681609
+ 2  (85,81,(9,1))       (85/166,81/166,0,0)                            0.058496206681609
+ 3  (85,(81,9),1)       (17/35,18/35,0,0)                              0.059883429167234
+ 4  (85,(81,1),9)       (85/167,82/167,0,0)                            0.058515018504803
+ 5  (85,(81,9,1))       (85/176,819/1760,91/1760,0)                    0.005713267573746 Contracted
+ 6  (85,(81,(9,1)))     (85/176,81/176,5/88,0)                         0.005986392935104 Huffman
+ 7  (85,((81,9),1))     (85/176,91/176,0,0)                            0.060189443283190
+ 8  (85,((81,1),9))     (85/176,91/176,0,0)                            0.060189443283190
+ 9  ((85,81),9,1)       (85/166,81/166,0,0)                            0.058496206681609
+10  ((85,81),(9,1))     (85/166,81/166,0,0)                            0.058496206681609
+11  ((85,9),81,1)       (94/175,81/175,0,0)                            0.059757972104870
+12  ((85,9),(81,1))     (47/88,41/88,0,0)                              0.059469539862610
+13  ((85,1),81,9)       (86/167,81/167,0,0)                            0.058513292918609
+14  ((85,1),(81,9))     (43/88,45/88,0,0)                              0.059592646754766
+15  ((85,81,9),1)       (85/166,81/166,0,0)                            0.058496206681609
+16  ((85,(81,9)),1)     (17/35,18/35,0,0)                              0.059883429167234
+17  (((85,81),9),1)     (85/166,81/166,0,0)                            0.058496206681609
+18  (((85,9),81),1)     (94/175,81/175,0,0)                            0.059757972104870
+19  ((85,81,1),9)       (85/166,81/166,0,0)                            0.058496206681609
+20  ((85,(81,1)),9)     (85/167,82/167,0,0)                            0.058515018504803
+21  (((85,81),1),9)     (85/166,81/166,0,0)                            0.058496206681609
+22  (((85,1),81),9)     (86/167,81/167,0,0)                            0.058513292918609
+23  ((85,9,1),81)       (8075/16544,81/176,855/16544,0)                0.005711934013642 Optimum
+24  ((85,(9,1)),81)     (85/176,81/176,5/88,0)                         0.005986392935104
+25  (((85,9),1),81)     (95/176,81/176,0,0)                            0.060036564406087
+26  (((85,1),9),81)     (95/176,81/176,0,0)                            0.060036564406087
+
+Every tree misses the conditional law on leaves 85, 81 and 9.
+Huffman splits 85 from (81,(9,1)). Contracting the last two splits gives
+(85,(81,9,1)) and redistributes the lost unit over 81 + 9 = 90 units.
+The unique minimizer is (81,(85,9,1)), shown above with the root children reversed.
+It keeps both root branches and shares that unit over 85 + 9 = 94 units.
+The contracted KL exceeds the minimum by strictly between 0.0000013335
+and 0.0000013336 nats. The contracted tree strictly improves on Huffman.

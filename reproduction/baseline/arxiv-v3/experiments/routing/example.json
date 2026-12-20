@@ -1,0 +1,303 @@
+{
+  "row": 91,
+  "id": "b0af150bd869651613c0117e82b86c0e5203d23f036987a5eec56947922cb3ce",
+  "gold_index": 6,
+  "gold": [
+    "bill_balance",
+    "banking",
+    "bill",
+    "balance"
+  ],
+  "reference": "A",
+  "raw_gold": 0.03430474898775484,
+  "p": 0.9,
+  "by_tree": {
+    "R": {
+      "hit": 0.03482196881237596,
+      "branches": [
+        {
+          "before_cut_reach": 1.0,
+          "raw_parent_mass": 1.0,
+          "retained_fraction": 0.9998717044024148,
+          "retained": 1,
+          "gold_group_rank": 1,
+          "groups": [
+            {
+              "calls": [
+                "freeze_account",
+                "balance",
+                "transactions",
+                "transfer",
+                "bill_due",
+                "pay_bill",
+                "bill_balance",
+                "report_fraud"
+              ],
+              "mass": 0.9998717044024148,
+              "conditional": 0.9998717044024148
+            },
+            {
+              "calls": [
+                "calendar",
+                "calendar_update",
+                "todo_list",
+                "todo_list_update",
+                "shopping_list",
+                "shopping_list_update",
+                "play_music",
+                "next_song"
+              ],
+              "mass": 0.00011832057712236329,
+              "conditional": 0.00011832057712236329
+            },
+            {
+              "calls": [
+                "restaurant_reservation",
+                "confirm_reservation",
+                "cancel_reservation",
+                "accept_reservations",
+                "restaurant_suggestion",
+                "recipe",
+                "calories",
+                "ingredients_list"
+              ],
+              "mass": 5.031687080370898e-06,
+              "conditional": 5.031687080370898e-06
+            },
+            {
+              "calls": [
+                "credit_limit",
+                "credit_limit_change",
+                "credit_score",
+                "improve_credit_score",
+                "rewards_balance",
+                "redeem_rewards",
+                "damaged_card",
+                "report_lost_card"
+              ],
+              "mass": 4.9433333824967085e-06,
+              "conditional": 4.9433333824967085e-06
+            }
+          ]
+        },
+        {
+          "before_cut_reach": 1.0,
+          "raw_parent_mass": 0.9998717044024148,
+          "retained_fraction": 0.990718253029876,
+          "retained": 2,
+          "gold_group_rank": 2,
+          "groups": [
+            {
+              "calls": [
+                "freeze_account",
+                "balance",
+                "transactions",
+                "transfer"
+              ],
+              "mass": 0.8561375225581929,
+              "conditional": 0.8562473753268912
+            },
+            {
+              "calls": [
+                "bill_due",
+                "pay_bill",
+                "bill_balance"
+              ],
+              "mass": 0.134453625681372,
+              "conditional": 0.13447087770298474
+            },
+            {
+              "calls": [
+                "report_fraud"
+              ],
+              "mass": 0.009280556162849845,
+              "conditional": 0.009281746970124011
+            }
+          ]
+        },
+        {
+          "before_cut_reach": 0.13573069567633134,
+          "raw_parent_mass": 0.134453625681372,
+          "retained_fraction": 0.9945038776027599,
+          "retained": 2,
+          "gold_group_rank": 2,
+          "groups": [
+            {
+              "calls": [
+                "pay_bill"
+              ],
+              "mass": 0.09940990311011966,
+              "conditional": 0.7393620112982381
+            },
+            {
+              "calls": [
+                "bill_balance"
+              ],
+              "mass": 0.03430474898775484,
+              "conditional": 0.2551418663045218
+            },
+            {
+              "calls": [
+                "bill_due"
+              ],
+              "mass": 0.0007389735834975258,
+              "conditional": 0.005496122397240103
+            }
+          ]
+        }
+      ]
+    },
+    "A": {
+      "hit": 0.0,
+      "branches": [
+        {
+          "before_cut_reach": 1.0,
+          "raw_parent_mass": 1.0,
+          "retained_fraction": 0.9998717044024148,
+          "retained": 1,
+          "gold_group_rank": 1,
+          "groups": [
+            {
+              "calls": [
+                "freeze_account",
+                "balance",
+                "transactions",
+                "transfer",
+                "bill_due",
+                "pay_bill",
+                "bill_balance",
+                "report_fraud"
+              ],
+              "mass": 0.9998717044024148,
+              "conditional": 0.9998717044024148
+            },
+            {
+              "calls": [
+                "calendar",
+                "calendar_update",
+                "todo_list",
+                "todo_list_update",
+                "shopping_list",
+                "shopping_list_update",
+                "play_music",
+                "next_song"
+              ],
+              "mass": 0.00011832057712236329,
+              "conditional": 0.00011832057712236329
+            },
+            {
+              "calls": [
+                "restaurant_reservation",
+                "confirm_reservation",
+                "cancel_reservation",
+                "accept_reservations",
+                "restaurant_suggestion",
+                "recipe",
+                "calories",
+                "ingredients_list"
+              ],
+              "mass": 5.031687080370898e-06,
+              "conditional": 5.031687080370898e-06
+            },
+            {
+              "calls": [
+                "credit_limit",
+                "credit_limit_change",
+                "credit_score",
+                "improve_credit_score",
+                "rewards_balance",
+                "redeem_rewards",
+                "damaged_card",
+                "report_lost_card"
+              ],
+              "mass": 4.9433333824967085e-06,
+              "conditional": 4.9433333824967085e-06
+            }
+          ]
+        },
+        {
+          "before_cut_reach": 1.0,
+          "raw_parent_mass": 0.9998717044024148,
+          "retained_fraction": 0.9878315265219336,
+          "retained": 2,
+          "gold_group_rank": 1,
+          "groups": [
+            {
+              "calls": [
+                "balance",
+                "bill_balance"
+              ],
+              "mass": 0.8882948889758053,
+              "conditional": 0.8884088679224154
+            },
+            {
+              "calls": [
+                "pay_bill"
+              ],
+              "mass": 0.09940990311011966,
+              "conditional": 0.0994226585995182
+            },
+            {
+              "calls": [
+                "report_fraud"
+              ],
+              "mass": 0.009280556162849845,
+              "conditional": 0.009281746970124011
+            },
+            {
+              "calls": [
+                "transfer"
+              ],
+              "mass": 0.0013057729298176185,
+              "conditional": 0.0013059404762314273
+            },
+            {
+              "calls": [
+                "transactions"
+              ],
+              "mass": 0.0008148082066661273,
+              "conditional": 0.0008149127563851875
+            },
+            {
+              "calls": [
+                "bill_due"
+              ],
+              "mass": 0.0007389735834975258,
+              "conditional": 0.0007390684027199091
+            },
+            {
+              "calls": [
+                "freeze_account"
+              ],
+              "mass": 2.6801433658717778e-05,
+              "conditional": 2.6804872605866944e-05
+            }
+          ]
+        },
+        {
+          "before_cut_reach": 0.8993526163822929,
+          "raw_parent_mass": 0.8882948889758053,
+          "retained_fraction": 0.9613813504800103,
+          "retained": 1,
+          "gold_group_rank": 2,
+          "groups": [
+            {
+              "calls": [
+                "balance"
+              ],
+              "mass": 0.8539901399880504,
+              "conditional": 0.9613813504800103
+            },
+            {
+              "calls": [
+                "bill_balance"
+              ],
+              "mass": 0.03430474898775484,
+              "conditional": 0.03861864951998976
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

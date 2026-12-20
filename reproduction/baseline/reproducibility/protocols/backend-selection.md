@@ -1,0 +1,3 @@
+# Backend cross-check
+
+The same SHA-verified Q8 weights, llama.cpp b11669, complete fresh prompt forward and float64 softmax are required for both backends. As a runtime option, score the whole round on one CUDA backend. Before accepting it, take the first 32 old prompt hashes in sorted order per task, per model, and compare to the stored round-three CPU outputs. Require unchanged gold support under every one of the 26 fixed trees and the sorted chain on every bridge row, and mean absolute change in raw conditional gold probability below .005 per task/model. Publish discrepancies. If the bridge fails, use the original CPU backend for both primary results. No part of this choice uses the new study outcomes.

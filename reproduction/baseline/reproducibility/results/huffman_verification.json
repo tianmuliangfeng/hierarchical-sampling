@@ -1,0 +1,228 @@
+{
+  "cpu_heldout": {
+    "backend": "cpu",
+    "models": {
+      "qwen15": {
+        "heldout_renders": 2560,
+        "support_match": 2560,
+        "weight_law_match": 2560,
+        "exact_vector_match_min_tie": 2560,
+        "exact_vector_match_max_tie": 2560,
+        "prompts_with_any_weight_tie": 1
+      },
+      "lfm12": {
+        "heldout_renders": 2560,
+        "support_match": 2560,
+        "weight_law_match": 2560,
+        "exact_vector_match_min_tie": 2560,
+        "exact_vector_match_max_tie": 2560,
+        "prompts_with_any_weight_tie": 0
+      }
+    },
+    "total_heldout": 5120,
+    "total_exact_match_min_tie": 5120,
+    "total_exact_match_max_tie": 5120
+  },
+  "gpu_heldout": {
+    "backend": "gpu",
+    "models": {
+      "qwen15": {
+        "heldout_renders": 2560,
+        "support_match": 2560,
+        "weight_law_match": 2560,
+        "exact_vector_match_min_tie": 2560,
+        "exact_vector_match_max_tie": 2560,
+        "prompts_with_any_weight_tie": 0
+      },
+      "lfm12": {
+        "heldout_renders": 2560,
+        "support_match": 2560,
+        "weight_law_match": 2560,
+        "exact_vector_match_min_tie": 2560,
+        "exact_vector_match_max_tie": 2560,
+        "prompts_with_any_weight_tie": 0
+      }
+    },
+    "total_heldout": 5120,
+    "total_exact_match_min_tie": 5120,
+    "total_exact_match_max_tie": 5120
+  },
+  "integer_grids": {
+    "total_above_threshold_comparisons": 9162,
+    "total_above_threshold_vector_diffs_tied_boundary": 66,
+    "total_nonuniform_endpoint_comparisons": 3434,
+    "total_nonuniform_endpoint_vector_diffs_tied_boundary": 118,
+    "total_changed_entries_at_tied_boundary": 368,
+    "total_non_boundary_changed_entries": 0,
+    "cells": [
+      {
+        "d": 3,
+        "p": "2/3",
+        "is_endpoint_nonunif": true,
+        "comparisons": 704,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 36,
+        "changed_entries_at_tied_boundary": 72,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 3,
+        "p": "3/4",
+        "is_endpoint_nonunif": false,
+        "comparisons": 728,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 22,
+        "changed_entries_at_tied_boundary": 44,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 3,
+        "p": "9/10",
+        "is_endpoint_nonunif": false,
+        "comparisons": 728,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 4,
+        "changed_entries_at_tied_boundary": 8,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 3,
+        "p": "1",
+        "is_endpoint_nonunif": false,
+        "comparisons": 728,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 0,
+        "changed_entries_at_tied_boundary": 0,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 4,
+        "p": "3/4",
+        "is_endpoint_nonunif": true,
+        "comparisons": 1410,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 61,
+        "changed_entries_at_tied_boundary": 122,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 4,
+        "p": "4/5",
+        "is_endpoint_nonunif": false,
+        "comparisons": 1430,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 37,
+        "changed_entries_at_tied_boundary": 74,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 4,
+        "p": "9/10",
+        "is_endpoint_nonunif": false,
+        "comparisons": 1430,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 3,
+        "changed_entries_at_tied_boundary": 6,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 4,
+        "p": "1",
+        "is_endpoint_nonunif": false,
+        "comparisons": 1430,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 0,
+        "changed_entries_at_tied_boundary": 0,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 5,
+        "p": "4/5",
+        "is_endpoint_nonunif": true,
+        "comparisons": 910,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 20,
+        "changed_entries_at_tied_boundary": 40,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 5,
+        "p": "9/10",
+        "is_endpoint_nonunif": false,
+        "comparisons": 924,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 0,
+        "changed_entries_at_tied_boundary": 0,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 5,
+        "p": "1",
+        "is_endpoint_nonunif": false,
+        "comparisons": 924,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 0,
+        "changed_entries_at_tied_boundary": 0,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 6,
+        "p": "5/6",
+        "is_endpoint_nonunif": true,
+        "comparisons": 410,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 1,
+        "changed_entries_at_tied_boundary": 2,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 6,
+        "p": "9/10",
+        "is_endpoint_nonunif": false,
+        "comparisons": 420,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 0,
+        "changed_entries_at_tied_boundary": 0,
+        "non_boundary_changed_entries": 0
+      },
+      {
+        "d": 6,
+        "p": "1",
+        "is_endpoint_nonunif": false,
+        "comparisons": 420,
+        "support_failures": 0,
+        "weight_law_failures": 0,
+        "vector_diff_unique_boundary": 0,
+        "vector_diff_tied_boundary": 0,
+        "changed_entries_at_tied_boundary": 0,
+        "non_boundary_changed_entries": 0
+      }
+    ]
+  }
+}

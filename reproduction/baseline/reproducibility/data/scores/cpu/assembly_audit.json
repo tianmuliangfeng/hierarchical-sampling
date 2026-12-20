@@ -1,0 +1,28 @@
+{
+  "qwen15": {
+    "old_panel": 64,
+    "fresh_panel": 24,
+    "max_panel_probability_difference": 8.881784197001252e-16,
+    "tail_overlap": 1093,
+    "max_tail_overlap_probability_difference": 1.5543122344752192e-15,
+    "local_primary_rows": 3493,
+    "remote_primary_rows": 1627,
+    "support_disagreements": 0
+  },
+  "lfm12": {
+    "old_panel": 64,
+    "fresh_panel": 24,
+    "max_panel_probability_difference": 5.551115123125783e-16,
+    "tail_overlap": 909,
+    "max_tail_overlap_probability_difference": 6.661338147750939e-16,
+    "local_primary_rows": 5089,
+    "remote_primary_rows": 31,
+    "support_disagreements": 0
+  },
+  "sha256": {
+    "qwen15-0.jsonl": "3b46b47fa0c9256fee8897b40ac49c563859987b91358a3adda1cb2cf77f16bc",
+    "qwen15-1.jsonl": "91ec81269c7686eb256a5e1d3757479489e5b522882c57dfe1f8e664be075d86",
+    "lfm12-0.jsonl": "01f6cff0f1ab05ca27a3c362b5b9aba8f0dd325dd41c99e2402f140de259bd53",
+    "lfm12-1.jsonl": "75b6742bc21e342476bc6c75bc14e3c37a69d10f2b3213c96bee7c6e2f24d7c9"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "exhaustive_d5_p34_k_le_3": {
+    "menus": 39,
+    "tree_menu_pairs": 9204,
+    "strict_subset_pairs": 568,
+    "violations": 0
+  },
+  "large_d_p90_k_le_9": {
+    "d=12_p=9/10": {
+      "menus": 80,
+      "tree_menu_pairs": 2880,
+      "strict_subset_pairs": 252,
+      "crossover_verified": 252,
+      "violations": 0
+    },
+    "d=25_p=9/10": {
+      "menus": 80,
+      "tree_menu_pairs": 2880,
+      "strict_subset_pairs": 206,
+      "crossover_verified": 206,
+      "violations": 0
+    },
+    "d=100_p=9/10": {
+      "menus": 80,
+      "tree_menu_pairs": 2880,
+      "strict_subset_pairs": 179,
+      "crossover_verified": 179,
+      "violations": 0
+    }
+  },
+  "sharpness_p90_k10_d11": {
+    "weights": [
+      1002,
+      1001,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      111
+    ],
+    "k": 10,
+    "rank_drops_leaf1": true,
+    "iso2_keeps_leaf1": true,
+    "rank_support_size": 9
+  }
+}
